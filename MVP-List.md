@@ -4,8 +4,8 @@ MVP List
 2. Readme
 3. Hosting on Heroku
 4. Posting images
-5. Voting on posts
-6. Commenting on posts
+5. Commenting on posts
+6. Voting on posts
 7. Albums
 
 Timeline
