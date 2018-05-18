@@ -1,6 +1,6 @@
 MVP List
 
-1. Accounts
+1. Accounts/user auth
 2. Readme
 3. Hosting on Heroku
 4. Posting images
