@@ -1,6 +1,6 @@
 Welcome to the fakegur wiki!
 
-[Component Hierarchy with Wireframes](https://github.com/akeefe09/fakegur/wiki/Component-Hierarchy)
+[Component Hierarchy](https://github.com/akeefe09/fakegur/wiki/Component-Hierarchy)
 
 [Database Schema](https://github.com/akeefe09/fakegur/wiki/Database-Schema)
 
@@ -9,3 +9,5 @@ Welcome to the fakegur wiki!
 [Routes](https://github.com/akeefe09/fakegur/wiki/Routes)
 
 [Sample State](https://github.com/akeefe09/fakegur/wiki/Sample-State)
+
+[Wireframes](https://github.com/akeefe09/fakegur/wiki/Wireframes)
